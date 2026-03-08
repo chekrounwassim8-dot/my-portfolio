@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Professionnel Portfolio</title>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav__container">
+            <div class="nav__logo">
+                <a href="#home">Portfolio</a>
+            </div>
+            <div class="nav__menu__btn" id="menu-btn">
+                <i class="ri-menu-line"></i>
+            </div>
+            <ul class="nav__links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education & Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certificate</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero__content">
+            <div class="hero__text">
+                <h1>Wassim Chekroun</h1>
+                <p>Passionate developer creating innovative digital solutions</p>
+                <div class="hero__buttons">
+                    <a href="#projects" class="btn btn--primary">See my projects</a>
+                    <a href="#contact" class="btn btn--secondary">Contact me</a>
+                </div>
+            </div>
+            <div class="hero__image">
+                <img src="assets/me.jpg" alt="Photo de profil" />
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section__title">About me</h2>
+            <div class="about__content">
+                <div class="about__image">
+                    <img src="assets/me.jpg" alt="Photo" />
+                </div>
+                <div class="about__text">
+                    <p>
+                        I am a passionate web developer with several years of experience creating innovative digital
+                        solutions.
+                        My expertise covers both frontend and backend development, with a specialization in modern
+                        technologies. </p>
+                    <p>
+                        I am a passionate web developer with several years of experience creating innovative digital
+                        solutions.
+                        My expertise covers both frontend and backend development, with a specialization in modern
+                        technologies.
+                    </p>
+                    <div class="about__stats">
+                        <div class="stat">
+                            <h3>12+</h3>
+                            <p>Projets réalisés</p>
+                        </div>
+                        <div class="stat">
+                            <h3>2+</h3>
+                            <p>Années d'expérience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section__title">Skills</h2>
+            <div class="skills__grid">
+                <div class="skill__category">
+                    <h3>Frontend</h3>
+                    <div class="skills__list">
+                        <div class="skill__item">
+                            <span>HTML/CSS</span>
+                            <div class="progress">
+                                <div class="progress__bar" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill__item">
+                            <span>JavaScript</span>
+                            <div class="progress">
+                                <div class="progress__bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill__item">
+                            <span>React</span>
+                            <div class="progress">
+                                <div class="progress__bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill__category">
+                    <h3>Backend</h3>
+                    <div class="skills__list">
+                        <div class="skill__item">
+                            <span>Node.js</span>
+                            <div class="progress">
+                                <div class="progress__bar" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill__item">
+                            <span>Python</span>
+                            <div class="progress">
+                                <div class="progress__bar" style="width: 82%"></div>
+                            </div>
+                        </div>
+                        <div class="skill__item">
+                            <span>Data Bases</span>
+                            <div class="progress">
+                                <div class="progress__bar" style="width: 87%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill__category">
+                    <h3>Tools & Others</h3>
+                    <div class="skills__list">
+                        <div class="skill__item">
+                            <span>Git/GitHub</span>
+                            <div class="progress">
+                                <div class="progress__bar" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill__item">
+                            <span>Design UI/UX</span>
+                            <div class="progress">
+                                <div class="progress__bar" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill__item">
+                            <span>Agile/Scrum</span>
+                            <div class="progress">
+                                <div class="progress__bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Experience Section -->
+    <section class="education" id="education">
+        <div class="container">
+            <h2 class="section__title">Education & Experience</h2>
+            <div class="education__content">
+                <!-- Education -->
+                <div class="education__block">
+                    <h3 class="education__subtitle">Education</h3>
+                    <div class="education__item">
+                        <div class="education__icon">
+                            <i class="ri-graduation-cap-line"></i>
+                        </div>
+                        <div class="education__info">
+                            <h4>3ème année Licence</h4>
+                            <p class="education__school">Université Abou Bakr Belkaid Tiemcen</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience -->
+                <div class="education__block">
+                    <h3 class="education__subtitle">Experience</h3>
+                    <div class="education__item">
+                        <div class="education__icon">
+                            <i class="ri-computer-line"></i>
+                        </div>
+                        <div class="education__info">
+                            <h4>Front-End Developer Freelance</h4>
+                            <p class="education__date">2024 - 2025</p>
+                        </div>
+                    </div>
+                    <div class="education__item">
+                        <div class="education__icon">
+                            <i class="ri-team-line"></i>
+                        </div>
+                        <div class="education__info">
+                            <h4>Member Cywork Club</h4>
+                            <p class="education__role">Department of External relations</p>
+                            <p class="education__date">2023 - 2024</p>
+                        </div>
+                    </div>
+                    <div class="education__item">
+                        <div class="education__icon">
+                            <i class="ri-team-line"></i>
+                        </div>
+                        <div class="education__info">
+                            <h4>Member Polytechnical Innovation Club</h4>
+                            <p class="education__role">Department of development</p>
+                            <p class="education__date">2021 - 2022</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section__title">My Projects</h2>
+            <div class="projects__grid">
+                <div class="project__card" data-project="0">
+                    <div class="project__image">
+                        <img src="assets/projet 1.png" alt="Vanture Travel" />
+                        <div class="project__overlay">
+                            <a href="https://vanture-amber.vercel.app/" target="_blank" class="btn btn--small">View
+                                Project</a>
+                        </div>
+                    </div>
+                    <div class="project__content">
+                        <h3>Vanture - Travel Platform</h3>
+                        <p>A modern travel booking platform with destination exploration, trip planning, and seamless
+                            booking experience.</p>
+                        <div class="project__tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project__card" data-project="1">
+                    <div class="project__image">
+                        <img src="assets/projet 2.png" alt="FoodMan App" />
+                        <div class="project__overlay">
+                            <a href="https://foodman-smoky.vercel.app/" target="_blank" class="btn btn--small">View
+                                Project</a>
+                        </div>
+                    </div>
+                    <div class="project__content">
+                        <h3>FoodMan - Food Delivery</h3>
+                        <p>A food delivery application with restaurant listings, menu browsing, cart management, and
+                            order tracking.</p>
+                        <div class="project__tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project__card" data-project="2">
+                    <div class="project__image">
+                        <img src="assets/projet 3.png" alt="BKSHOP E-commerce" />
+                        <div class="project__overlay">
+                            <a href="https://nbs15.github.io/BKSHOP/" target="_blank" class="btn btn--small">View
+                                Project</a>
+                        </div>
+                    </div>
+                    <div class="project__content">
+                        <h3>BKSHOP - E-commerce Store</h3>
+                        <p>A complete e-commerce platform with product catalog, shopping cart, checkout process, and
+                            payment integration.</p>
+                        <div class="project__tags">
+                            <span>React</span>
+                            <span>Tailwind CSS</span>
+                            <span>NodeJS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications" id="certifications">
+        <div class="container">
+            <h2 class="section__title">Certificate</h2>
+            <div class="certifications__grid" id="certifications-grid">
+                <div class="cert__card">
+                    <img src="assets/a.jpg" alt="Certification 1" />
+             
+                </div>
+                <div class="cert__card">
+                    <img src="assets/b.jpg" alt="Certification 2" />
+                  
+                </div>
+                <div class="cert__card">
+                    <img src="assets/c.jpg" alt="Certification 3" />
+
+                </div>
+            </div>
+            <div class="certifications__button">
+                <button id="load-more-certs" class="btn btn--primary">View All Certificates</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Modal -->
+    <div id="certs-modal" class="modal">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h2>All Certificates</h2>
+                <button class="modal__close" id="close-modal">
+                    <i class="ri-close-line"></i>
+                </button>
+            </div>
+            <div class="modal__body">
+                <div class="modal__grid" id="modal-certs-grid">
+                    <!-- Certificates will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section__title">Contacte me</h2>
+            <div class="contact__content">
+                <div class="contact__info">
+                    <div class="contact__item">
+                        <i class="ri-mail-line"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>chekrounwassim8@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact__item">
+                        <i class="ri-phone-line"></i>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>+213 555 69 58 66</p>
+                        </div>
+                    </div>
+                    <div class="contact__item">
+                        <i class="ri-map-pin-line"></i>
+                        <div>
+                            <h4>Localisation</h4>
+                            <p>Tlemcen, Algeria</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact__form">
+                    <div class="form__group">
+                        <input type="text" placeholder="name" required />
+                    </div>
+                    <div class="form__group">
+                        <input type="email" placeholder="email" required />
+                    </div>
+                    <div class="form__group">
+                        <textarea placeholder="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Send</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h4>Portfolio</h4>
+                    <p>Passionate web developer creating innovative digital solutions.</p>
+                </div>
+                <div class="footer__section">
+                    <h4>Quick links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer__section">
+                    <h4>Social Media</h4>
+                    <div class="social__links">
+                        <a href="https://www.linkedin.com/Wassim Chekroun/" target="_blank" title="LinkedIn">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="https://github.com/chekrounwassim8-dot" target="_blank" title="GitHub">
+                            <i class="ri-github-fill"></i>
+                        </a>
+                        <a href="mailto:chekrounwassim8@gmail.com" title="Email">
+                            <i class="ri-mail-fill"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2025 Wassim Chekroun . All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
